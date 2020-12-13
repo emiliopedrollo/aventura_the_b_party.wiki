@@ -7,3 +7,5 @@ NPCs
 Tarina - Ladina
 
 Zodge - Capitão dos Flaming Fist
+
+Marcos e Pedro - Chantagistas do Flaming Fist
