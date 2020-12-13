@@ -1,1 +1,1 @@
-Welcome to the aventura_the_b_party wiki!
+[[Musica do fantasma elfo]]
