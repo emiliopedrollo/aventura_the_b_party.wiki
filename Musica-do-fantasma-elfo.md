@@ -1,11 +1,8 @@
+```
 Oh canta a canção de Elturel
-
 De água, bosques e colinas
-
 O sol nasce em seus penhascos corados
-
 E campos verdes e imóveis.
-
 Esta terra de alegria duradoura
 Lar dos fortes e corajosos
 Renomada por todos, através dos reinos,
@@ -26,3 +23,4 @@ Nós somos ligados por um pacto mortal
 Que só termina com a morte
 E então vamos cantar sobre Elturel
 Até nosso último suspiro.
+```
