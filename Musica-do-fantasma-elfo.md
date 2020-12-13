@@ -1,7 +1,11 @@
 Oh canta a canção de Elturel
- De água, bosques e colinas
+
+De água, bosques e colinas
+
 O sol nasce em seus penhascos corados
+
 E campos verdes e imóveis.
+
 Esta terra de alegria duradoura
 Lar dos fortes e corajosos
 Renomada por todos, através dos reinos,
