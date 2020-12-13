@@ -1,0 +1,1 @@
+É um barco que capturamos após matar os piratas que estavam de guarda
